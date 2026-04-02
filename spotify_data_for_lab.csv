@@ -1,0 +1,151 @@
+﻿rank,song_title,artist,streams,popularity,primary_genre,bpm,danceability,energy,valence,acousticness,release_year,artist_country,explicit,dataset_part
+1.0,Blinding Lights,The Weeknd,5.26,526.0,Synth-Pop,171,0.51,0.8,0.33,0.0,2019,Canada,False,Spotify All-Time Most Streamed Top 100
+2.0,Shape of You,Ed Sheeran,4.9,490.00000000000006,Pop/Dancehall,96,0.83,0.65,0.93,0.08,2017,UK,False,Spotify All-Time Most Streamed Top 100
+3.0,Someone You Loved,Lewis Capaldi,4.05,405.0,Pop,77,0.6,0.45,0.42,0.29,2018,UK,False,Spotify All-Time Most Streamed Top 100
+4.0,Sunflower,Post Malone & Swae Lee,3.98,398.0,Hip-Hop/Pop,93,0.76,0.49,0.84,0.15,2018,USA,False,Spotify All-Time Most Streamed Top 100
+5.0,One Dance,Drake,3.92,392.0,Afrobeats/Pop,100,0.79,0.62,0.68,0.09,2016,Canada,False,Spotify All-Time Most Streamed Top 100
+6.0,Stay,The Kid LAROI & Justin Bieber,3.87,387.0,Pop,170,0.59,0.8,0.6,0.0,2021,Australia,True,Spotify All-Time Most Streamed Top 100
+7.0,Believer,Imagine Dragons,3.76,376.0,Alt Rock,125,0.33,0.86,0.45,0.07,2017,USA,False,Spotify All-Time Most Streamed Top 100
+8.0,Rockstar,Post Malone ft. 21 Savage,3.72,372.0,Hip-Hop,159,0.55,0.52,0.13,0.08,2017,USA,True,Spotify All-Time Most Streamed Top 100
+9.0,Dance Monkey,Tones and I,3.69,369.0,Pop,98,0.83,0.63,0.73,0.14,2019,Australia,False,Spotify All-Time Most Streamed Top 100
+10.0,Happier,Marshmello & Bastille,3.65,365.0,EDM/Pop,100,0.62,0.82,0.96,0.02,2018,USA/UK,False,Spotify All-Time Most Streamed Top 100
+11.0,Senorita,Shawn Mendes & Camila Cabello,3.62,362.0,Latin Pop,117,0.75,0.74,0.75,0.14,2019,Canada/Cuba,False,Spotify All-Time Most Streamed Top 100
+12.0,Watermelon Sugar,Harry Styles,3.58,358.0,Indie Pop,95,0.55,0.82,0.74,0.12,2019,UK,False,Spotify All-Time Most Streamed Top 100
+13.0,Perfect,Ed Sheeran,3.55,355.0,Pop/Folk,95,0.66,0.43,0.41,0.37,2017,UK,False,Spotify All-Time Most Streamed Top 100
+14.0,Levitating,Dua Lipa,3.52,352.0,Nu-Disco,103,0.7,0.82,0.91,0.0,2020,UK,False,Spotify All-Time Most Streamed Top 100
+15.0,Heat Waves,Glass Animals,3.4,340.0,Indie Pop,80,0.51,0.54,0.58,0.22,2020,UK,False,Spotify All-Time Most Streamed Top 100
+16.0,Bad Guy,Billie Eilish,3.37,337.0,Electropop,135,0.7,0.43,0.56,0.0,2019,USA,False,Spotify All-Time Most Streamed Top 100
+17.0,Drivers License,Olivia Rodrigo,3.34,334.0,Pop,73,0.59,0.43,0.13,0.28,2021,USA,False,Spotify All-Time Most Streamed Top 100
+18.0,Circles,Post Malone,3.31,331.0,Pop Rap,121,0.69,0.55,0.72,0.09,2019,USA,False,Spotify All-Time Most Streamed Top 100
+19.0,Memories,Maroon 5,3.28,328.0,Pop,91,0.76,0.36,0.7,0.52,2019,USA,False,Spotify All-Time Most Streamed Top 100
+20.0,Shallow,Lady Gaga & Bradley Cooper,3.25,325.0,Pop/Country,96,0.59,0.55,0.37,0.22,2018,USA,False,Spotify All-Time Most Streamed Top 100
+21.0,As It Was,Harry Styles,3.22,322.0,Indie Pop,174,0.52,0.73,0.36,0.0,2022,UK,False,Spotify All-Time Most Streamed Top 100
+22.0,Dynamite,BTS,3.19,319.0,Pop/Funk,114,0.74,0.77,0.74,0.01,2020,South Korea,False,Spotify All-Time Most Streamed Top 100
+23.0,Flowers,Miley Cyrus,3.16,316.0,Pop,118,0.74,0.74,0.88,0.1,2023,USA,False,Spotify All-Time Most Streamed Top 100
+24.0,Counting Stars,OneRepublic,3.14,314.0,Pop Rock,122,0.62,0.8,0.58,0.12,2013,USA,False,Spotify All-Time Most Streamed Top 100
+25.0,Lucid Dreams,Juice WRLD,3.11,311.0,Emo Rap,84,0.51,0.49,0.22,0.07,2018,USA,True,Spotify All-Time Most Streamed Top 100
+26.0,Closer,The Chainsmokers ft. Halsey,3.08,308.0,EDM/Pop,95,0.74,0.65,0.77,0.04,2016,USA,True,Spotify All-Time Most Streamed Top 100
+27.0,Calm Down,Rema & Selena Gomez,3.02,302.0,Afrobeats/Pop,106,0.8,0.72,0.78,0.08,2022,Nigeria/USA,False,Spotify All-Time Most Streamed Top 100
+28.0,Anti-Hero,Taylor Swift,2.99,299.0,Indie Pop,97,0.64,0.58,0.47,0.1,2022,USA,False,Spotify All-Time Most Streamed Top 100
+29.0,Save Your Tears,The Weeknd,2.88,288.0,Synth-Pop,118,0.68,0.82,0.78,0.01,2020,Canada,False,Spotify All-Time Most Streamed Top 100
+30.0,Die For You,The Weeknd,2.86,286.0,R&B,95,0.4,0.55,0.32,0.04,2016,Canada,False,Spotify All-Time Most Streamed Top 100
+31.0,Lovely,Billie Eilish & Khalid,2.84,284.0,Indie Pop,95,0.35,0.3,0.08,0.5,2018,USA,False,Spotify All-Time Most Streamed Top 100
+32.0,Uptown Funk,Mark Ronson ft. Bruno Mars,2.53,252.99999999999997,Funk/Pop,115,0.9,0.96,0.82,0.02,2014,USA,False,Spotify All-Time Most Streamed Top 100
+33.0,Sweater Weather,The Neighbourhood,2.47,247.00000000000003,Indie Rock,124,0.59,0.64,0.5,0.26,2013,USA,False,Spotify All-Time Most Streamed Top 100
+34.0,Cruel Summer,Taylor Swift,2.72,272.0,Synth-Pop,170,0.55,0.7,0.57,0.12,2019,USA,False,Spotify All-Time Most Streamed Top 100
+35.0,Despacito,Luis Fonsi ft. Daddy Yankee,2.15,215.0,Reggaeton,178,0.69,0.81,0.81,0.22,2017,Puerto Rico,False,Spotify All-Time Most Streamed Top 100
+36.0,Havana,Camila Cabello ft. Young Thug,2.13,213.0,Latin Pop,105,0.76,0.58,0.61,0.14,2017,Cuba/USA,False,Spotify All-Time Most Streamed Top 100
+37.0,Easy On Me,Adele,2.02,202.0,Pop/Soul,62,0.34,0.26,0.17,0.76,2021,UK,False,Spotify All-Time Most Streamed Top 100
+38.0,Lose Yourself,Eminem,1.95,195.0,Hip-Hop,171,0.66,0.62,0.26,0.0,2002,USA,True,Spotify All-Time Most Streamed Top 100
+39.0,Numb,Linkin Park,1.82,182.0,Alt Rock,118,0.46,0.9,0.15,0.02,2003,USA,False,Spotify All-Time Most Streamed Top 100
+40.0,Smells Like Teen Spirit,Nirvana,1.8,180.0,Grunge,117,0.5,0.9,0.44,0.0,1991,USA,False,Spotify All-Time Most Streamed Top 100
+41.0,Espresso,Sabrina Carpenter,1.76,176.0,Pop,104,0.8,0.73,0.96,0.06,2024,USA,False,Spotify All-Time Most Streamed Top 100
+42.0,Radioactive,Imagine Dragons,1.74,174.0,Alt Rock,136,0.38,0.76,0.23,0.1,2012,USA,False,Spotify All-Time Most Streamed Top 100
+43.0,Running Up That Hill,Kate Bush,1.52,152.0,Art Pop,112,0.41,0.68,0.25,0.08,1985,UK,False,Spotify All-Time Most Streamed Top 100
+44.0,Not Like Us,Kendrick Lamar,1.5,150.0,Hip-Hop,101,0.82,0.72,0.62,0.04,2024,USA,True,Spotify All-Time Most Streamed Top 100
+45.0,good 4 u,Olivia Rodrigo,1.48,148.0,Pop Punk,166,0.56,0.9,0.65,0.0,2021,USA,False,Spotify All-Time Most Streamed Top 100
+46.0,All I Want for Christmas Is You,Mariah Carey,2.76,276.0,Holiday Pop,150,0.42,0.66,0.78,0.32,1994,USA,False,Spotify All-Time Most Streamed Top 100
+47.0,Starboy,The Weeknd ft. Daft Punk,2.62,262.0,Synth-Pop,186,0.68,0.79,0.5,0.0,2016,Canada,True,Spotify All-Time Most Streamed Top 100
+48.0,goosebumps,Travis Scott,2.59,259.0,Hip-Hop,130,0.62,0.68,0.39,0.06,2016,USA,True,Spotify All-Time Most Streamed Top 100
+49.0,7 rings,Ariana Grande,2.56,256.0,Trap Pop,140,0.64,0.61,0.49,0.02,2019,USA,True,Spotify All-Time Most Streamed Top 100
+50.0,Die With A Smile,Lady Gaga & Bruno Mars,1.84,184.0,Pop,120,0.72,0.68,0.55,0.18,2024,USA,False,Spotify All-Time Most Streamed Top 100
+51.0,Peaches,Justin Bieber,1.6,160.0,R&B/Pop,90,0.68,0.52,0.69,0.16,2021,Canada,False,Spotify All-Time Most Streamed Top 100
+52.0,Falling,Harry Styles,2.4,240.0,Pop Rock,88,0.43,0.43,0.07,0.38,2019,UK,False,Spotify All-Time Most Streamed Top 100
+53.0,Thunder,Imagine Dragons,3.49,349.0,Alt Rock,168,0.6,0.52,0.55,0.01,2017,USA,False,Spotify All-Time Most Streamed Top 100
+54.0,Bad Habits,Ed Sheeran,1.62,162.0,Synth-Pop,126,0.68,0.83,0.72,0.0,2021,UK,False,Spotify All-Time Most Streamed Top 100
+55.0,Butter,BTS,1.6,160.0,Funk/Pop,110,0.79,0.73,0.74,0.01,2021,South Korea,False,Spotify All-Time Most Streamed Top 100
+56.0,Night Changes,One Direction,2.34,234.0,Pop,82,0.56,0.54,0.72,0.3,2014,UK,False,Spotify All-Time Most Streamed Top 100
+57.0,High Hopes,Panic! At The Disco,2.32,231.99999999999997,Pop Rock,191,0.66,0.83,0.84,0.04,2018,USA,False,Spotify All-Time Most Streamed Top 100
+58.0,Riptide,Vance Joy,2.5,250.0,Indie Folk,131,0.66,0.55,0.82,0.5,2013,Australia,False,Spotify All-Time Most Streamed Top 100
+59.0,Way Down We Go,KALEO,2.29,229.0,Blues Rock,78,0.46,0.48,0.28,0.26,2016,Iceland,False,Spotify All-Time Most Streamed Top 100
+60.0,Heather,Conan Gray,2.26,225.99999999999997,Indie Pop,86,0.44,0.3,0.3,0.54,2020,USA,False,Spotify All-Time Most Streamed Top 100
+61.0,Mood,24kGoldn ft. iann dior,2.2,220.00000000000003,Pop Punk,150,0.7,0.75,0.6,0.02,2020,USA,True,Spotify All-Time Most Streamed Top 100
+62.0,Photograph,Ed Sheeran,3.45,345.0,Folk Pop,96,0.6,0.56,0.52,0.31,2014,UK,False,Spotify All-Time Most Streamed Top 100
+63.0,Love Yourself,Justin Bieber,2.93,293.0,Acoustic Pop,102,0.62,0.38,0.55,0.46,2015,Canada,False,Spotify All-Time Most Streamed Top 100
+64.0,Without Me,Halsey,2.82,282.0,Pop,130,0.58,0.69,0.3,0.05,2018,USA,False,Spotify All-Time Most Streamed Top 100
+65.0,Something Just Like This,The Chainsmokers & Coldplay,2.9,290.0,EDM/Pop,103,0.62,0.73,0.53,0.06,2017,USA/UK,False,Spotify All-Time Most Streamed Top 100
+66.0,Positions,Ariana Grande,2.65,265.0,R&B/Pop,144,0.74,0.66,0.69,0.04,2020,USA,False,Spotify All-Time Most Streamed Top 100
+67.0,Roses,SAINt JHN,3.42,342.0,Hip-Hop,98,0.72,0.62,0.44,0.06,2016,USA,False,Spotify All-Time Most Streamed Top 100
+68.0,Thinking Out Loud,Ed Sheeran,2.1,210.0,Soul/R&B,79,0.78,0.44,0.46,0.3,2014,UK,False,Spotify All-Time Most Streamed Top 100
+69.0,Wrecking Ball,Miley Cyrus,2.08,208.0,Pop Rock,72,0.36,0.53,0.24,0.24,2013,USA,False,Spotify All-Time Most Streamed Top 100
+70.0,golden hour,JVKE,2.68,268.0,Indie Pop,98,0.59,0.55,0.86,0.28,2022,USA,False,Spotify All-Time Most Streamed Top 100
+71.0,Unstoppable,Sia,2.96,296.0,Pop,84,0.64,0.44,0.55,0.18,2016,Australia,False,Spotify All-Time Most Streamed Top 100
+72.0,abcdefu,GAYLE,1.99,199.0,Pop Punk,144,0.58,0.85,0.68,0.02,2021,USA,True,Spotify All-Time Most Streamed Top 100
+73.0,Sunroof,Nicky Youre & Dazy,1.64,164.0,Indie Pop,138,0.76,0.8,0.96,0.06,2021,USA,False,Spotify All-Time Most Streamed Top 100
+74.0,Beautiful Things,Benson Boone,1.4,140.0,Pop Rock,97,0.46,0.68,0.46,0.07,2024,USA,False,Spotify All-Time Most Streamed Top 100
+75.0,middle of the night,Elley Duhé,2.7,270.0,Pop,97,0.62,0.62,0.44,0.14,2022,USA,False,Spotify All-Time Most Streamed Top 100
+76.0,Savage Love,Jawsh 685 & Jason Derulo,1.86,186.0,Pop,107,0.76,0.69,0.65,0.01,2020,NZ/USA,False,Spotify All-Time Most Streamed Top 100
+77.0,APT.,ROSE & Bruno Mars,1.66,166.0,K-Pop/Pop,145,0.86,0.79,0.88,0.05,2024,South Korea,False,Spotify All-Time Most Streamed Top 100
+78.0,Welcome To The Black Parade,My Chemical Romance,1.78,178.0,Alt Rock,64,0.31,0.85,0.12,0.0,2006,USA,False,Spotify All-Time Most Streamed Top 100
+79.0,Iris,Goo Goo Dolls,1.72,172.0,Alt Rock,77,0.33,0.28,0.14,0.58,1998,USA,False,Spotify All-Time Most Streamed Top 100
+80.0,Astronaut In The Ocean,Masked Wolf,1.7,170.0,Hip-Hop,145,0.72,0.79,0.38,0.04,2019,Australia,False,Spotify All-Time Most Streamed Top 100
+81.0,Levii's Jeans,Beyoncé ft. Post Malone,1.68,168.0,Country/Pop,106,0.72,0.65,0.72,0.14,2024,USA,False,Spotify All-Time Most Streamed Top 100
+82.0,Lose Control,Teddy Swims,1.65,165.0,R&B/Soul,90,0.6,0.55,0.64,0.21,2023,USA,False,Spotify All-Time Most Streamed Top 100
+83.0,Too Sweet,Hozier,1.63,163.0,Indie Folk,86,0.62,0.48,0.68,0.42,2024,Ireland,False,Spotify All-Time Most Streamed Top 100
+84.0,Sign of the Times,Harry Styles,2.05,204.99999999999997,Art Rock,90,0.3,0.53,0.1,0.2,2017,UK,False,Spotify All-Time Most Streamed Top 100
+85.0,Adore You,Harry Styles,1.9,190.0,Indie Pop,108,0.56,0.76,0.66,0.04,2019,UK,False,Spotify All-Time Most Streamed Top 100
+86.0,Arcade,Duncan Laurence,1.88,188.0,Indie Pop,86,0.34,0.3,0.1,0.52,2019,Netherlands,False,Spotify All-Time Most Streamed Top 100
+87.0,See You Again,Wiz Khalifa ft. Charlie Puth,1.42,142.0,Hip-Hop/Pop,80,0.53,0.37,0.48,0.42,2015,USA,False,Spotify All-Time Most Streamed Top 100
+88.0,Attention,Charlie Puth,1.44,144.0,Pop,107,0.78,0.68,0.6,0.06,2017,USA,True,Spotify All-Time Most Streamed Top 100
+89.0,In The Stars,Benson Boone,1.68,168.0,Pop,80,0.51,0.44,0.42,0.28,2023,USA,False,Spotify All-Time Most Streamed Top 100
+90.0,Kiss Me More,Doja Cat ft. SZA,2.23,223.0,Pop/R&B,115,0.78,0.66,0.8,0.02,2021,USA,False,Spotify All-Time Most Streamed Top 100
+91.0,End Of Beginning,Djo,1.6,160.0,Indie Rock,139,0.52,0.64,0.44,0.1,2022,USA,False,Spotify All-Time Most Streamed Top 100
+92.0,Ribs,Lorde,1.54,154.0,Indie Pop,104,0.38,0.44,0.22,0.3,2013,New Zealand,False,Spotify All-Time Most Streamed Top 100
+93.0,Lemon Tree,Fools Garden,1.46,146.0,Pop Rock,139,0.74,0.76,0.86,0.38,1996,Germany,False,Spotify All-Time Most Streamed Top 100
+94.0,Bliss,Muse,1.62,162.0,Alt Rock,154,0.44,0.82,0.44,0.04,2001,UK,False,Spotify All-Time Most Streamed Top 100
+95.0,Stumblin' In,Cyril & Violet Skies,1.58,158.0,Pop,90,0.66,0.54,0.76,0.22,2023,Netherlands,False,Spotify All-Time Most Streamed Top 100
+96.0,Electricity,Silk City & Dua Lipa,1.92,192.0,EDM/Pop,143,0.76,0.88,0.72,0.0,2018,UK,False,Spotify All-Time Most Streamed Top 100
+97.0,Blinding Lights (Remix),The Weeknd & Rosalía,1.44,144.0,Synth-Pop,171,0.54,0.8,0.36,0.01,2020,Canada/Spain,False,Spotify All-Time Most Streamed Top 100
+98.0,Falling For You,Peachy feat. mxmtoon,1.56,156.0,Indie Pop,150,0.64,0.42,0.72,0.38,2018,USA,False,Spotify All-Time Most Streamed Top 100
+99.0,Laugh Now Cry Later,Drake ft. Lil Durk,3.05,305.0,Hip-Hop,142,0.82,0.62,0.55,0.02,2020,Canada,True,Spotify All-Time Most Streamed Top 100
+100.0,Shake It Off,Taylor Swift,1.6,160.0,Pop,160,0.65,0.8,0.94,0.06,2014,USA,False,Spotify All-Time Most Streamed Top 100
+1.0,Die With A Smile,Lady Gaga & Bruno Mars,1.7,170.0,Pop,120,0.72,0.68,0.55,0.18,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+2.0,APT.,ROSE & Bruno Mars,1.62,162.0,K-Pop/Pop,145,0.86,0.79,0.88,0.05,2024,South Korea,False,Spotify Wrapped 2025 Top 50 Global Songs
+3.0,Espresso,Sabrina Carpenter,1.55,155.0,Pop,104,0.8,0.73,0.96,0.06,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+4.0,Please Please Please,Sabrina Carpenter,1.48,148.0,Pop,107,0.7,0.66,0.87,0.1,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+5.0,Taste,Sabrina Carpenter,1.41,141.0,Pop,117,0.78,0.7,0.82,0.08,2024,USA,True,Spotify Wrapped 2025 Top 50 Global Songs
+6.0,Birds Of A Feather,Billie Eilish,1.38,138.0,Indie Pop,88,0.75,0.44,0.65,0.38,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+7.0,Not Like Us,Kendrick Lamar,1.35,135.0,Hip-Hop,101,0.82,0.72,0.62,0.04,2024,USA,True,Spotify Wrapped 2025 Top 50 Global Songs
+8.0,"Good Luck, Babe!",Chappell Roan,1.29,129.0,Pop,131,0.66,0.78,0.56,0.04,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+9.0,Beautiful Things,Benson Boone,1.24,124.0,Pop Rock,97,0.46,0.68,0.46,0.07,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+10.0,Lose Control,Teddy Swims,1.2,120.0,R&B/Soul,90,0.6,0.55,0.64,0.21,2023,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+11.0,Too Sweet,Hozier,1.18,118.0,Indie Folk,86,0.62,0.48,0.68,0.42,2024,Ireland,False,Spotify Wrapped 2025 Top 50 Global Songs
+12.0,Lunch,Billie Eilish,1.15,114.99999999999999,Indie Pop,96,0.7,0.52,0.55,0.14,2024,USA,True,Spotify Wrapped 2025 Top 50 Global Songs
+13.0,Boom Boom Boom Boom,ROSE,1.12,112.00000000000001,K-Pop/Pop,140,0.84,0.82,0.92,0.03,2024,South Korea,False,Spotify Wrapped 2025 Top 50 Global Songs
+14.0,Million Dollar Baby,Tommy Richman,1.09,109.00000000000001,R&B/Pop,135,0.77,0.76,0.8,0.06,2024,USA,True,Spotify Wrapped 2025 Top 50 Global Songs
+15.0,Sticky,Shaboozey,1.07,107.0,Country/Hip-Hop,93,0.72,0.58,0.74,0.18,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+16.0,A Bar Song (Tipsy),Shaboozey,1.05,105.0,Country,96,0.7,0.6,0.78,0.22,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+17.0,I Had Some Help,Post Malone ft. Morgan Wallen,1.03,103.0,Country/Pop,110,0.74,0.65,0.8,0.15,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+18.0,Flowers,Miley Cyrus,0.98,98.0,Pop,118,0.74,0.74,0.88,0.1,2023,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+19.0,Cruel Summer,Taylor Swift,0.96,96.0,Synth-Pop,170,0.55,0.7,0.57,0.12,2019,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+20.0,Fortnight,Taylor Swift ft. Post Malone,0.94,94.0,Indie Pop,107,0.55,0.54,0.22,0.18,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+21.0,Levii's Jeans,Beyoncé ft. Post Malone,0.92,92.0,Country/Pop,106,0.72,0.65,0.72,0.14,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+22.0,Texas Hold 'Em,Beyoncé,0.9,90.0,Country,87,0.62,0.6,0.74,0.35,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+23.0,Gata Only,FloyyMenor & Cris MJ,0.88,88.0,Reggaeton,105,0.86,0.8,0.76,0.05,2023,Chile,True,Spotify Wrapped 2025 Top 50 Global Songs
+24.0,Tusa,KAROL G & Nicki Minaj,0.87,87.0,Reggaeton,130,0.78,0.78,0.72,0.08,2019,Colombia,False,Spotify Wrapped 2025 Top 50 Global Songs
+25.0,Lovin On Me,Jack Harlow,0.85,85.0,Hip-Hop/Pop,100,0.78,0.62,0.85,0.07,2023,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+26.0,Baile Inolvidable,KAROL G,0.84,84.0,Latin Pop,100,0.8,0.72,0.82,0.1,2024,Colombia,False,Spotify Wrapped 2025 Top 50 Global Songs
+27.0,LTME Post,Gracie Abrams,0.82,82.0,Indie Pop,92,0.6,0.48,0.44,0.3,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+28.0,Bed Chem,Sabrina Carpenter,0.8,80.0,Pop,104,0.72,0.58,0.78,0.12,2024,USA,True,Spotify Wrapped 2025 Top 50 Global Songs
+29.0,Exes,Tate McRae,0.79,79.0,Pop,128,0.8,0.72,0.72,0.08,2024,Canada,False,Spotify Wrapped 2025 Top 50 Global Songs
+30.0,Jump,Tyla,0.78,78.0,Afrobeats,110,0.86,0.76,0.84,0.06,2024,South Africa,False,Spotify Wrapped 2025 Top 50 Global Songs
+31.0,Water,Tyla,0.77,77.0,Afrobeats,107,0.82,0.7,0.8,0.08,2023,South Africa,False,Spotify Wrapped 2025 Top 50 Global Songs
+32.0,I Can Do It With A Broken Heart,Taylor Swift,0.76,76.0,Synth-Pop,164,0.64,0.74,0.68,0.04,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+33.0,luther,Kendrick Lamar & SZA,0.74,74.0,Hip-Hop/R&B,76,0.56,0.42,0.48,0.32,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+34.0,WILDFLOWER,Billie Eilish,0.73,73.0,Indie Pop,90,0.6,0.42,0.5,0.42,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+35.0,Pink Pony Club,Chappell Roan,0.72,72.0,Synth-Pop,130,0.72,0.8,0.62,0.06,2021,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+36.0,Femininomenon,Chappell Roan,0.71,71.0,Synth-Pop,116,0.7,0.78,0.68,0.04,2023,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+37.0,End Of Beginning,Djo,0.7,70.0,Indie Rock,139,0.52,0.64,0.44,0.1,2022,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+38.0,Like That,Kendrick Lamar,0.69,69.0,Hip-Hop,100,0.7,0.68,0.42,0.06,2024,USA,True,Spotify Wrapped 2025 Top 50 Global Songs
+39.0,we can't be friends,Ariana Grande,0.68,68.0,R&B/Pop,72,0.48,0.4,0.28,0.5,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+40.0,Vampire,Olivia Rodrigo,0.67,67.0,Pop Rock,91,0.52,0.58,0.44,0.08,2023,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+41.0,Stumblin' In,Cyril & Violet Skies,0.66,66.0,Pop,90,0.66,0.54,0.76,0.22,2023,Netherlands,False,Spotify Wrapped 2025 Top 50 Global Songs
+42.0,Yellow,Coldplay,0.64,64.0,Alternative,88,0.46,0.54,0.36,0.14,2000,UK,False,Spotify Wrapped 2025 Top 50 Global Songs
+43.0,Pretty Girl,Clairo,0.63,63.0,Indie Pop,97,0.7,0.52,0.68,0.28,2017,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+44.0,Running Up That Hill,Kate Bush,0.62,62.0,Art Pop,112,0.41,0.68,0.25,0.08,1985,UK,False,Spotify Wrapped 2025 Top 50 Global Songs
+45.0,good 4 u,Olivia Rodrigo,0.61,61.0,Pop Punk,166,0.56,0.9,0.65,0.0,2021,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+46.0,Shake It Off,Taylor Swift,0.6,60.0,Pop,160,0.65,0.8,0.94,0.06,2014,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+47.0,Espresso (Remix),Sabrina Carpenter & Jimin,0.59,59.0,Pop/K-Pop,104,0.82,0.74,0.92,0.05,2024,USA/S.Korea,False,Spotify Wrapped 2025 Top 50 Global Songs
+48.0,That's So True,Gracie Abrams,0.58,57.99999999999999,Indie Pop,97,0.64,0.55,0.66,0.22,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+49.0,Bodyguard,Beyoncé,0.57,56.99999999999999,Country,90,0.6,0.56,0.66,0.38,2024,USA,False,Spotify Wrapped 2025 Top 50 Global Songs
+50.0,Azizam,Ed Sheeran,0.56,56.00000000000001,Pop/Folk,88,0.7,0.52,0.72,0.32,2023,UK,False,Spotify Wrapped 2025 Top 50 Global Songs
